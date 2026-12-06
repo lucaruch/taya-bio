@@ -1,0 +1,69 @@
+{
+  "brand": "Lívia Moreau",
+  "specialty": "Lash artist · Brussels",
+  "headline": "Lashes that feel like you.",
+  "intro": "Tailored lash extensions and lifts in a quiet Ixelles studio.",
+  "aboutTitle": "Lovely to meet you. I’m Lívia.",
+  "story": "I’ve always loved the quiet care that goes into working with your hands. In lash artistry I found a way to bring precision and lightness together.",
+  "approach": "I work with classic individual extensions, soft volume and lash lifts. Every appointment begins with a conversation about your style, your routine and what feels right for you.",
+  "offerings": "The lash menu",
+  "menuIntro": "From understated definition to soft volume, find a finish that feels like you.",
+  "galleryTitle": "Up close",
+  "galleryIntro": "A visual notebook of textures, curls and finishes.",
+  "visitTitle": "A place to slow down.",
+  "visitIntro": "One-to-one appointments in Ixelles, Brussels.",
+  "hoursText": "Tuesday to Friday, 10 am–7 pm · Saturday, 10 am–4 pm",
+  "addressText": "Ixelles, Brussels, Belgium · demonstration address",
+  "title": "Lívia Moreau | Lash artist in Brussels",
+  "description": "Classic extensions, volume and lash lifts in Ixelles, Brussels. Explore Lívia Moreau’s lash treatments and book on WhatsApp.",
+  "waGreeting": "Hi Lívia! When is your next available appointment?",
+  "waService": "Hi Lívia! Could you tell me your availability for {service}?",
+  "preparation": "Arrive without eye make-up and allow a little extra time to talk through the look you want.",
+  "cancelPolicy": "Please let me know on WhatsApp at least 24 hours before your appointment if you need to cancel or move it.",
+  "privacyPolicy": "This demonstration site does not collect booking information. If you open WhatsApp, its own privacy policy applies to the conversation.",
+  "quote": "I appreciated how carefully we chose the shape. The finish was subtle, just as I’d hoped.",
+  "questionPrep": "How should I prepare?",
+  "questionAlt": "How long do extensions last?",
+  "answerAlt": "Wear depends on your natural lash cycle and aftercare. During the session I’ll explain how to clean them and when to consider a fill.",
+  "services": [
+    {
+      "name": "Classic extensions",
+      "description": "One extension per natural lash for softly defined eyes."
+    },
+    {
+      "name": "Brazilian volume",
+      "description": "Y-shaped extensions for light, well-defined volume."
+    },
+    {
+      "name": "Hybrid volume",
+      "description": "Individual extensions and fans for a textured finish."
+    },
+    {
+      "name": "Lash lift",
+      "description": "A gentle curl that enhances the shape of your natural lashes."
+    },
+    {
+      "name": "Lash fill",
+      "description": "Replaces shed extensions to refresh your look between full sets."
+    }
+  ],
+  "captions": [
+    "Extensions in detail",
+    "A soft curl",
+    "Lívia in the studio",
+    "Individual lashes",
+    "Volume curl",
+    "Lashes in profile"
+  ],
+  "categories": [
+    "Treatments",
+    "Studio"
+  ],
+  "groupNames": {
+    "classic": "Classics",
+    "volume": "Volume",
+    "lift": "Lifts",
+    "facial": "Facials",
+    "massage": "Massage"
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "brand": "Lívia Moreau",
+  "specialty": "Styliste du regard · Bruxelles",
+  "headline": "Un regard qui vous ressemble.",
+  "intro": "Extensions de cils et rehaussement sur mesure, dans un studio paisible à Ixelles.",
+  "aboutTitle": "Enchantée, moi c’est Lívia.",
+  "story": "J’ai toujours aimé le soin discret des métiers manuels. Le travail des cils m’a permis de réunir précision et légèreté.",
+  "approach": "Je pratique la pose cil à cil, les techniques de volume et le rehaussement. Chaque rendez-vous commence par un échange sur votre style, votre quotidien et vos envies.",
+  "offerings": "La carte des cils",
+  "menuIntro": "D’une définition discrète à un volume léger, choisissez la finition qui vous ressemble.",
+  "galleryTitle": "De tout près",
+  "galleryIntro": "Un carnet de textures, de courbures et de finitions.",
+  "visitTitle": "Un moment pour ralentir.",
+  "visitIntro": "Sur rendez-vous, en séance individuelle à Ixelles, Bruxelles.",
+  "hoursText": "Du mardi au vendredi, 10 h–19 h · Samedi, 10 h–16 h",
+  "addressText": "Ixelles, Bruxelles, Belgique · adresse fictive",
+  "title": "Lívia Moreau | Cils à Bruxelles",
+  "description": "Pose cil à cil, volumes et rehaussement à Ixelles, Bruxelles. Découvrez les prestations de Lívia Moreau et réservez sur WhatsApp.",
+  "waGreeting": "Bonjour Lívia ! Pourriez-vous m’indiquer vos prochains créneaux ?",
+  "waService": "Bonjour Lívia ! Quels créneaux avez-vous pour cette prestation : {service} ?",
+  "preparation": "Venez sans maquillage sur les yeux et prévoyez quelques minutes pour discuter du résultat souhaité.",
+  "cancelPolicy": "Pour déplacer ou annuler un rendez-vous, prévenez-moi par WhatsApp au moins 24 heures à l’avance.",
+  "privacyPolicy": "Ce site de démonstration ne recueille aucune donnée de réservation. Si vous ouvrez WhatsApp, sa politique de confidentialité s’applique à la conversation.",
+  "quote": "J’ai apprécié le soin apporté au choix de la forme. Le résultat était tout en douceur, exactement ce que je voulais.",
+  "questionPrep": "Comment préparer mon rendez-vous ?",
+  "questionAlt": "Combien de temps tiennent les extensions ?",
+  "answerAlt": "La tenue dépend du cycle naturel des cils et de leur entretien. Pendant la séance, je vous explique comment les nettoyer et quand envisager un remplissage.",
+  "services": [
+    {
+      "name": "Pose cil à cil",
+      "description": "Une extension par cil naturel pour souligner le regard en douceur."
+    },
+    {
+      "name": "Volume brésilien",
+      "description": "Des extensions en Y pour un volume léger et bien défini."
+    },
+    {
+      "name": "Volume hybride",
+      "description": "Un mélange de cils individuels et d’éventails pour une finition texturée."
+    },
+    {
+      "name": "Rehaussement de cils",
+      "description": "Une courbure qui met en valeur vos cils naturels."
+    },
+    {
+      "name": "Remplissage",
+      "description": "Un complément d’extensions pour rafraîchir la pose entre deux rendez-vous."
+    }
+  ],
+  "captions": [
+    "Le détail des extensions",
+    "Une courbure douce",
+    "Lívia au studio",
+    "Cil à cil",
+    "Courbe et volume",
+    "Regard de profil"
+  ],
+  "categories": [
+    "Soins",
+    "Studio"
+  ],
+  "groupNames": {
+    "classic": "Classiques",
+    "volume": "Volume",
+    "lift": "Rehaussement",
+    "facial": "Visage",
+    "massage": "Massages"
+  }
+}

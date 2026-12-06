@@ -1,0 +1,91 @@
+{
+  "id": "963125b7-4558-4609-b386-1c8e18b48020",
+  "clientId": "28d47025-fb0d-48a6-8915-39baf79b174f",
+  "plan": "basic",
+  "version": "1.1.0",
+  "locale": "fr",
+  "timezone": "Europe/Brussels",
+  "currency": "EUR",
+  "demo": true,
+  "domain": null,
+  "apiBase": null,
+  "features": {
+    "booking": false,
+    "reviews": true,
+    "gallery": true
+  },
+  "theme": "livia",
+  "tokens": {
+    "paper": "#faf5ef",
+    "ink": "#352527",
+    "accent": "#783e49",
+    "soft": "#f2e5df",
+    "muted": "#674f50",
+    "line": "#cdb9b6"
+  },
+  "whatsapp": "+32000000000",
+  "instagram": "https://www.instagram.com/",
+  "map": "https://www.openstreetmap.org/search?query=Ixelles%20Bruxelles",
+  "phoneCode": "+32",
+  "services": [
+    {
+      "id": "22daed12-f65c-4355-8a86-1c6f1ed682b0",
+      "price": 65,
+      "minutes": 90,
+      "image": 0,
+      "group": "classic",
+      "featured": false
+    },
+    {
+      "id": "22daed12-f65c-4355-8a86-1c6f1ed682b1",
+      "price": 80,
+      "minutes": 105,
+      "image": 0,
+      "group": "volume",
+      "featured": false
+    },
+    {
+      "id": "22daed12-f65c-4355-8a86-1c6f1ed682b2",
+      "price": 85,
+      "minutes": 120,
+      "image": 1,
+      "group": "volume",
+      "featured": false
+    },
+    {
+      "id": "22daed12-f65c-4355-8a86-1c6f1ed682b3",
+      "price": 55,
+      "minutes": 55,
+      "image": 1,
+      "group": "lift",
+      "featured": false
+    },
+    {
+      "id": "22daed12-f65c-4355-8a86-1c6f1ed682b4",
+      "price": 45,
+      "minutes": 60,
+      "image": 0,
+      "group": "classic",
+      "featured": true
+    }
+  ],
+  "professionals": [],
+  "emailEnabled": false,
+  "galleryCategories": [
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+  ],
+  "composition": [
+    "services",
+    "about",
+    "reviews",
+    "gallery",
+    "booking",
+    "faq",
+    "visit"
+  ]
+}

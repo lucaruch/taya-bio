@@ -1,0 +1,69 @@
+{
+  "brand": "Lívia Moreau",
+  "specialty": "Especialista em cílios · Bruxelas",
+  "headline": "Um olhar que é só seu.",
+  "intro": "Extensões e lash lifting sob medida, num espaço tranquilo em Ixelles.",
+  "aboutTitle": "Prazer, sou Lívia.",
+  "story": "Sempre gostei do cuidado silencioso que existe no trabalho manual. Encontrei no trabalho com cílios uma forma de unir precisão e leveza.",
+  "approach": "Meu trabalho reúne extensões fio a fio, técnicas de volume e lash lifting. Cada sessão começa com uma conversa sobre o seu estilo, a sua rotina e o que faz você se sentir à vontade.",
+  "offerings": "O menu de cílios",
+  "menuIntro": "Da definição discreta ao volume suave, escolha o acabamento que combina com você.",
+  "galleryTitle": "De perto",
+  "galleryIntro": "Um caderno visual de texturas, curvaturas e acabamentos.",
+  "visitTitle": "Um lugar para desacelerar.",
+  "visitIntro": "Atendimento individual com hora marcada, em Ixelles, Bruxelas.",
+  "hoursText": "Terça a sexta, 10h–19h · Sábado, 10h–16h",
+  "addressText": "Ixelles, Bruxelas, Bélgica · endereço demonstrativo",
+  "title": "Lívia Moreau | Cílios em Bruxelas",
+  "description": "Extensões clássicas, volume e lash lifting em Ixelles, Bruxelas. Conheça os procedimentos de Lívia Moreau e agende pelo WhatsApp.",
+  "waGreeting": "Olá, Lívia! Gostaria de saber os horários disponíveis.",
+  "waService": "Olá, Lívia! Gostaria de saber os horários para {service}.",
+  "preparation": "Chegue sem maquiagem nos olhos e reserve alguns minutos a mais para conversar sobre o efeito desejado.",
+  "cancelPolicy": "Avise pelo WhatsApp com pelo menos 24 horas de antecedência para alterar ou cancelar seu horário.",
+  "privacyPolicy": "Este site de demonstração não coleta dados de agendamento. Ao abrir o WhatsApp, a conversa segue sob a política de privacidade desse serviço.",
+  "quote": "Gostei do cuidado na escolha do formato. O acabamento ficou discreto, do jeito que eu queria.",
+  "questionPrep": "Como devo me preparar?",
+  "questionAlt": "Quanto tempo duram as extensões?",
+  "answerAlt": "A duração depende do ciclo natural dos fios e dos cuidados em casa. Na sessão eu explico a rotina de limpeza e quando avaliar a manutenção.",
+  "services": [
+    {
+      "name": "Extensão clássica",
+      "description": "Um fio por cílio natural para realçar o olhar com leveza."
+    },
+    {
+      "name": "Volume brasileiro",
+      "description": "Fios em Y para um volume leve e bem definido."
+    },
+    {
+      "name": "Volume híbrido",
+      "description": "Uma combinação de fios individuais e leques para um acabamento texturizado."
+    },
+    {
+      "name": "Lash lifting",
+      "description": "Curvatura que realça a forma dos seus próprios cílios."
+    },
+    {
+      "name": "Manutenção",
+      "description": "Reposição dos fios para renovar o acabamento entre aplicações."
+    }
+  ],
+  "captions": [
+    "Extensões em detalhe",
+    "Curvatura suave",
+    "Lívia no estúdio",
+    "Fio a fio",
+    "Curva de volume",
+    "Perfil do olhar"
+  ],
+  "categories": [
+    "Procedimentos",
+    "Estúdio"
+  ],
+  "groupNames": {
+    "classic": "Clássicos",
+    "volume": "Volume",
+    "lift": "Lifting",
+    "facial": "Faciais",
+    "massage": "Massagens"
+  }
+}
